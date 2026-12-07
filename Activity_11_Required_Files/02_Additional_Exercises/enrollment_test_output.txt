@@ -1,0 +1,15 @@
+Students: 10
+Courses: 5
+Enrollments: 15
+Enroll student 4 in course 4: Warning: student is already enrolled in this course.
+Enroll student 4 in course 1: Enrollment successful.
+Courses for Suatin, John Paolo:
+Programming
+Engineering Drawing
+Physics
+Students in Programming:
+Anna Reyes
+Suatin, John Paolo
+Lara Garcia
+Miguel Flores
+Student registered. ID: 11

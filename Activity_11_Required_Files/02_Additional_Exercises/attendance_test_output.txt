@@ -1,0 +1,13 @@
+Attendance saved.
+Attendance saved.
+Attendance saved.
+Attendance saved.
+Attendance on 2026-12-01:
+Anna Reyes | 2026-12-01 | Present
+Carlos Dela Cruz | 2026-12-01 | Absent
+Suatin, John Paolo | 2026-12-01 | Present
+Attendance for Suatin, John Paolo:
+Suatin, John Paolo | 2026-12-01 | Present
+Suatin, John Paolo | 2026-12-02 | Present
+Update Carlos to Present: Attendance saved.
+Invalid date rejected.

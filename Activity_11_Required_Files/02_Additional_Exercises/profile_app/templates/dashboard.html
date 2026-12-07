@@ -1,0 +1,8 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Profile Dashboard</title></head><body>
+<h1>Profile Dashboard</h1>
+{% for message in get_flashed_messages() %}<p role="status">{{ message }}</p>{% endfor %}
+<h2>{{ user.display_name }}</h2>
+{% if user.image_filename %}<img src="{{ url_for('static', filename='uploads/' + user.image_filename) }}" alt="Profile picture" width="160">{% endif %}
+<form action="{{ url_for('profile') }}" method="post" enctype="multipart/form-data"><input type="hidden" name="csrf" value="{{ session.csrf }}"><p><label>Display name <input name="display_name" value="{{ user.display_name }}" required maxlength="100"></label></p><p><label>Profile picture <input type="file" name="image" accept=".jpg,.jpeg,.png"></label></p><button>Update Profile</button></form>
+<form action="{{ url_for('logout') }}" method="post"><input type="hidden" name="csrf" value="{{ session.csrf }}"><button>Log out</button></form>
+</body></html>

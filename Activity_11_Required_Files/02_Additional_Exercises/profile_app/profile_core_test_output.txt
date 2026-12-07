@@ -1,0 +1,9 @@
+Updated display name: Suatin, John Paolo
+Image filename stored: True
+Image saved: True
+Saved image format: PNG
+Other user unchanged: True
+Rejected: Only matching JPG, JPEG or PNG images are allowed.
+Rejected: Only matching JPG, JPEG or PNG images are allowed.
+Rejected: Invalid image file.
+All profile-core tests passed.

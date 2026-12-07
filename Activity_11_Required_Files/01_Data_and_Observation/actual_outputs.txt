@@ -1,0 +1,20 @@
+1. [('Anna Reyes', 'BS ECE')]
+2. [(1, 'Anna Reyes', 'BS ECE', 4), (2, 'Carlos Dela Cruz', 'BS EE', 2), (3, 'Mika Santos', 'BS CE', 2), (4, 'Suatin, John Paolo', 'BS ECE', 1)]
+3. [('BS ECE', 2)]
+4. [(1, 'Anna Reyes', 'BS ECE', 4, 'Graduating'), (2, 'Carlos Dela Cruz', 'BS EE', 2, 'Regular'), (3, 'Mika Santos', 'BS CE', 2, 'Regular'), (4, 'Suatin, John Paolo', 'BS ECE', 1, 'Regular')]
+5. [('Anna Reyes', 'Electronics and Communications Engineering'), ('Carlos Dela Cruz', 'Electrical Engineering'), ('Mika Santos', 'Civil Engineering'), ('Suatin, John Paolo', 'Electronics and Communications Engineering')]
+6. (2,)
+7. [('BS ECE', 4), ('BS EE', 2), ('BS CE', 2)]
+8. [(2, 'Carlos Dela Cruz', 'BS EE', 2), (4, 'Suatin, John Paolo', 'BS ECE', 1)]
+9. [('Anna Reyes',)]
+10. []
+11. [('BS CE', 1, 2.0), ('BS ECE', 2, 2.5), ('BS EE', 1, 2.0)]
+12. [('Anna Reyes', 'A'), ('Carlos Dela Cruz', 'C'), ('Mika Santos', 'M'), ('Suatin, John Paolo', 'S')]
+13. (4, 'Suatin, John Paolo', 'BS ECE', 1)
+14. [('BS ECE', 2)]
+15. [('BS ECE',), ('BS EE',), ('BS CE',)]
+16. [(4, 'Suatin, John Paolo', 'BS ECE', 1)]
+17. [(1,)]
+18. []
+19. Error: no such table: unknown_table
+20. [('BS ECE', 2)]
